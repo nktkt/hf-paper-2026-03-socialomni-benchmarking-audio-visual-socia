@@ -1,0 +1,90 @@
+{
+  "perception_samples": [
+    {
+      "sample_id": "perc_0001",
+      "clip": {
+        "video_id": "v0001",
+        "domain": "Entertainment",
+        "subcategory": "Sports",
+        "duration": 30.5,
+        "is_consistent": true,
+        "transcript": "And the goal is scored by number 10!",
+        "speakers": ["Commentator_A", "Commentator_B", "Player_10", "Coach"]
+      },
+      "timestamp": 12.3,
+      "options": ["Commentator_A", "Commentator_B", "Player_10", "Coach"],
+      "ground_truth": "A",
+      "is_consistent": true
+    },
+    {
+      "sample_id": "perc_0002",
+      "clip": {
+        "video_id": "v0002",
+        "domain": "Professional",
+        "subcategory": "Business",
+        "duration": 45.0,
+        "is_consistent": false,
+        "transcript": "Let me present the quarterly results.",
+        "speakers": ["CEO", "CFO", "Analyst", "Reporter"]
+      },
+      "timestamp": 8.7,
+      "options": ["CEO", "CFO", "Analyst", "Reporter"],
+      "ground_truth": "B",
+      "is_consistent": false
+    },
+    {
+      "sample_id": "perc_0003",
+      "clip": {
+        "video_id": "v0003",
+        "domain": "Daily Life",
+        "subcategory": "Food",
+        "duration": 22.0,
+        "is_consistent": true,
+        "transcript": "Today we are making pasta from scratch.",
+        "speakers": ["Chef", "Assistant", "Guest", "Narrator"]
+      },
+      "timestamp": 5.0,
+      "options": ["Chef", "Assistant", "Guest", "Narrator"],
+      "ground_truth": "A",
+      "is_consistent": true
+    }
+  ],
+  "generation_samples": [
+    {
+      "sample_id": "gen_0001",
+      "clip": {
+        "video_id": "v0004",
+        "domain": "Narrative",
+        "subcategory": "Emotion",
+        "duration": 60.0,
+        "is_consistent": true,
+        "transcript": "I just cannot believe what happened today.",
+        "speakers": ["Person_A", "Person_B"]
+      },
+      "ground_truth_timestamp": 15.0,
+      "candidate_speaker": "Person_B",
+      "reference_responses": [
+        "I understand how you feel. Tell me more.",
+        "That sounds really tough. What happened?"
+      ]
+    },
+    {
+      "sample_id": "gen_0002",
+      "clip": {
+        "video_id": "v0005",
+        "domain": "Entertainment",
+        "subcategory": "Art",
+        "duration": 40.0,
+        "is_consistent": true,
+        "transcript": "This piece was inspired by the Renaissance masters.",
+        "speakers": ["Curator", "Visitor"]
+      },
+      "ground_truth_timestamp": 22.5,
+      "candidate_speaker": "Visitor",
+      "reference_responses": [
+        "Which specific masters influenced this work?",
+        "The colors remind me of Caravaggio."
+      ]
+    }
+  ]
+}
